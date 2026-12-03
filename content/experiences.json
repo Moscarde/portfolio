@@ -1,8 +1,30 @@
 [
     {
         "title": "Engenheiro de Dados",
+        "local": "ViV",
+        "date": "nov 2026 – atual",
+        "bullets": [
+            "Desenvolvimento e manutenção de pipelines de ingestão e transformação com Apache Airflow e Airbyte.",
+            "Modelagem em camadas com SQL, dbt e ClickHouse, com contratos de dados e validações de qualidade.",
+            "Migração de cargas legadas de SQL Server e SSIS, com validação de paridade entre plataformas.",
+            "CI/CD com GitLab, sustentação de ambientes de QA e produção, monitoramento de pipelines e controle de acesso.",
+            "Uso de agentes de código, engenharia de contexto e desenvolvimento orientado a especificações para implementar pipelines e contratos de dados, com revisão humana, testes automatizados e validação em QA."
+        ],
+        "skills": [
+            "Airflow",
+            "Airbyte",
+            "SQL",
+            "dbt",
+            "ClickHouse",
+            "SQL Server",
+            "SSIS",
+            "GitLab CI/CD"
+        ]
+    },
+    {
+        "title": "Engenheiro de Dados",
         "local": "Secretaria Municipal de Saúde do Rio de Janeiro · híbrido",
-        "date": "set 2025 – atual",
+        "date": "set 2025 – nov 2026",
         "bullets": [
             "Pipelines de dados hospitalares (internações, altas, leitos, cirurgias) orquestrados no Airflow, com validações de qualidade e modelagem em camadas no dbt.",
             "Reestruturei a captura legada de dados: cerca de 90% menos hardware e de 5 para 36 unidades processadas em paralelo.",

@@ -1,7 +1,7 @@
 [
     {
         "featured": true,
-        "date": "nov 2025 – atual",
+        "date": "nov 2025 – nov 2026",
         "kind": "engenharia de dados · SMS-Rio",
         "title": "Plataforma de dados SUBHUE",
         "description": "Plataforma de dados da subsecretaria hospitalar da SMS-Rio: Airflow 3 orquestra as ingestões e as transformações em dbt.",
@@ -24,7 +24,7 @@
     },
     {
         "featured": true,
-        "date": "abr 2026 – atual",
+        "date": "abr 2026 – nov 2026",
         "kind": "full stack · SMS-Rio",
         "title": "Portal DIID",
         "description": "Plataforma interna da Divisão de Inovação e Inteligência de Dados da SMS-Rio. Reúne dados, painéis e aplicações usados pelas equipes da secretaria num único portal, com autenticação, permissões por grupo e auditoria.",
