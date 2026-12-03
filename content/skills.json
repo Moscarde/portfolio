@@ -4,6 +4,7 @@
         "items": [
             "Apache Airflow",
             "Airbyte",
+            "SSIS",
             "dbt",
             "Python",
             "APIs REST",
@@ -15,6 +16,8 @@
         "title": "Bancos e armazenamento",
         "items": [
             "PostgreSQL",
+            "ClickHouse",
+            "SQL Server",
             "SQL",
             "MySQL",
             "DuckDB",
@@ -29,6 +32,7 @@
             "Polars",
             "SQLAlchemy",
             "Data Quality",
+            "Contratos de dados",
             "Reverse ETL"
         ]
     },
@@ -50,6 +54,7 @@
             "Docker Compose",
             "systemd",
             "Zabbix",
+            "GitLab CI/CD",
             "Git"
         ]
     },
@@ -58,6 +63,7 @@
         "items": [
             "Looker Studio",
             "Power BI",
+            "Agentes de código",
             "LLMs locais",
             "spaCy",
             "Gemini",
